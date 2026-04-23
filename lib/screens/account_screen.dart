@@ -345,7 +345,7 @@ class _PseudoQr extends StatelessWidget {
     1, 1, 0, 1,
   ];
 
-  _PseudoQr();
+  const _PseudoQr();
 
   @override
   Widget build(BuildContext context) {

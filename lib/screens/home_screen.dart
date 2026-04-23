@@ -67,14 +67,14 @@ class _WelcomeSection extends StatelessWidget {
         TextField(
           decoration: InputDecoration(
             hintText: 'Search by title, author, or ISBN...',
-            hintStyle: TextStyle(color: Colors.white.withOpacity(0.5)),
+            hintStyle: TextStyle(color: Colors.white.withValues(alpha: 0.5)),
             filled: true,
             fillColor: const Color(0xFF171C20),
-            prefixIcon: Icon(Icons.search, color: Colors.white.withOpacity(0.6)),
+            prefixIcon: Icon(Icons.search, color: Colors.white.withValues(alpha: 0.6)),
             contentPadding: const EdgeInsets.symmetric(vertical: 16),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: Colors.white.withOpacity(0.15)),
+              borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.15)),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
@@ -178,7 +178,7 @@ class _ReadingCard extends StatelessWidget {
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: Colors.white.withOpacity(0.14)),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.14)),
         gradient: const LinearGradient(
           colors: [Color(0xFF1E293B), Color(0xFF0F172A)],
           begin: Alignment.topLeft,
@@ -216,7 +216,7 @@ class _ReadingCard extends StatelessWidget {
                   book.author,
                   style: TextStyle(
                     fontSize: 13,
-                    color: Colors.white.withOpacity(0.65),
+                    color: Colors.white.withValues(alpha: 0.65),
                   ),
                 ),
                 const Spacer(),
@@ -248,7 +248,7 @@ class _ReadingCard extends StatelessWidget {
                   child: LinearProgressIndicator(
                     minHeight: 6,
                     value: book.progressValue,
-                    backgroundColor: Colors.white.withOpacity(0.15),
+                    backgroundColor: Colors.white.withValues(alpha: 0.15),
                     color: AppColors.primary,
                   ),
                 ),
@@ -341,7 +341,7 @@ class _RecommendationCard extends StatelessWidget {
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(
-              color: Colors.white.withOpacity(0.6),
+              color: Colors.white.withValues(alpha: 0.6),
               fontSize: 11,
               letterSpacing: 0.7,
             ),
@@ -383,7 +383,7 @@ class _GenreGrid extends StatelessWidget {
         return Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: Colors.white.withOpacity(0.14)),
+            border: Border.all(color: Colors.white.withValues(alpha: 0.14)),
             gradient: const LinearGradient(
               colors: [Color(0xFF1E293B), Color(0xFF0F172A)],
               begin: Alignment.topLeft,

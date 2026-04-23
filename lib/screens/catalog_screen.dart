@@ -60,7 +60,7 @@ class _HeroSection extends StatelessWidget {
           'literature, and modern intellectual discourse.',
           style: Theme.of(
             context,
-          ).textTheme.titleMedium?.copyWith(color: Colors.white.withOpacity(0.65)),
+          ).textTheme.titleMedium?.copyWith(color: Colors.white.withValues(alpha: 0.65)),
         ),
       ],
     );
@@ -104,14 +104,14 @@ class _SearchField extends StatelessWidget {
     return TextField(
       decoration: InputDecoration(
         hintText: 'Search by title, author, or ISBN...',
-        hintStyle: TextStyle(color: Colors.white.withOpacity(0.5)),
+        hintStyle: TextStyle(color: Colors.white.withValues(alpha: 0.5)),
         filled: true,
         fillColor: const Color(0xFF0A0F12),
-        prefixIcon: Icon(Icons.search, color: Colors.white.withOpacity(0.6)),
+        prefixIcon: Icon(Icons.search, color: Colors.white.withValues(alpha: 0.6)),
         contentPadding: const EdgeInsets.symmetric(vertical: 16),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
-          borderSide: BorderSide(color: Colors.white.withOpacity(0.12)),
+          borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.12)),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
@@ -132,7 +132,7 @@ class _RefineButton extends StatelessWidget {
       style: OutlinedButton.styleFrom(
         padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
         backgroundColor: const Color(0xFF1B2024),
-        side: BorderSide(color: Colors.white.withOpacity(0.12)),
+        side: BorderSide(color: Colors.white.withValues(alpha: 0.12)),
         foregroundColor: Colors.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
       ),
@@ -171,9 +171,9 @@ class _FilterSidebar extends StatelessWidget {
                   (category) => Chip(
                     label: Text(category),
                     backgroundColor: const Color(0xFF1B2024),
-                    side: BorderSide(color: Colors.white.withOpacity(0.06)),
+                    side: BorderSide(color: Colors.white.withValues(alpha: 0.06)),
                     labelStyle: TextStyle(
-                      color: Colors.white.withOpacity(0.8),
+                      color: Colors.white.withValues(alpha: 0.8),
                       fontSize: 12,
                     ),
                     shape: RoundedRectangleBorder(
@@ -187,7 +187,7 @@ class _FilterSidebar extends StatelessWidget {
           _FilterTitle('Publication Era'),
           const SizedBox(height: 10),
           DropdownButtonFormField<String>(
-            value: 'All Eras',
+            initialValue: 'All Eras',
             items: const [
               DropdownMenuItem(value: 'All Eras', child: Text('All Eras')),
               DropdownMenuItem(
@@ -207,7 +207,7 @@ class _FilterSidebar extends StatelessWidget {
               fillColor: const Color(0xFF1B2024),
               enabledBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(8),
-                borderSide: BorderSide(color: Colors.white.withOpacity(0.12)),
+                borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.12)),
               ),
               focusedBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(8),
@@ -252,10 +252,10 @@ class _CheckItem extends StatelessWidget {
         Checkbox(
           value: false,
           onChanged: (_) {},
-          side: BorderSide(color: Colors.white.withOpacity(0.3)),
+          side: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
           activeColor: AppColors.primary,
         ),
-        Text(label, style: TextStyle(color: Colors.white.withOpacity(0.85))),
+        Text(label, style: TextStyle(color: Colors.white.withValues(alpha: 0.85))),
       ],
     );
   }
@@ -377,7 +377,7 @@ class _CatalogBookCard extends StatelessWidget {
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.white.withOpacity(0.1)),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
         gradient: const LinearGradient(
           colors: [Color(0xFF1E293B), Color(0xFF0F172A)],
           begin: Alignment.topLeft,
@@ -431,7 +431,7 @@ class _CatalogBookCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 3),
-          Text(book.author, style: TextStyle(color: Colors.white.withOpacity(0.65))),
+          Text(book.author, style: TextStyle(color: Colors.white.withValues(alpha: 0.65))),
           const Spacer(),
           Row(
             children: [
@@ -441,7 +441,7 @@ class _CatalogBookCard extends StatelessWidget {
                   size: 16,
                   color: i <= book.rating
                       ? AppColors.primary
-                      : Colors.white.withOpacity(0.35),
+                      : Colors.white.withValues(alpha: 0.35),
                 ),
               const Spacer(),
               TextButton(
@@ -476,9 +476,9 @@ class _PagerButton extends StatelessWidget {
         height: 38,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: Colors.white.withOpacity(0.2)),
+          border: Border.all(color: Colors.white.withValues(alpha: 0.2)),
         ),
-        child: Icon(icon, color: Colors.white.withOpacity(0.75)),
+        child: Icon(icon, color: Colors.white.withValues(alpha: 0.75)),
       ),
     );
   }
